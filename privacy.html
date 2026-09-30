@@ -21,7 +21,7 @@
 
   <main>
     <h1>Política de Privacidade</h1>
-    <div class="meta">Versão 2.0 · atualizada em 20 de setembro de 2026</div>
+    <div class="meta">Versão 2.1 · atualizada em 29 de setembro de 2026</div>
 
     <nav class="toc" aria-label="Índice da Política de Privacidade">
       <strong>Índice</strong>
@@ -77,6 +77,8 @@ O Barrica utiliza localStorage/AsyncStorage do navegador ou do dispositivo para 
 3.6. Analytics de produto
 O Barrica utiliza o PostHog (operador) para análise de uso do aplicativo (eventos como abertura de tela, criação de conta, ações em check-in, harmonização e interações sociais). Depois que você entra na sua conta, esses eventos passam a ser associados ao seu identificador de usuário e ao seu username, e não a um identificador anônimo: é possível, para nós, saber quais ações vieram de qual conta. Não enviamos ao PostHog o conteúdo das suas degustações, fotos ou comentários, apenas metadados de uso, e não utilizamos cookies de publicidade direcionada nem fazemos profiling para venda de dados.
 
+A equipe do Barrica também consulta, em um painel interno de acesso restrito, indicadores de uso por conta, calculados a partir dos dados do próprio aplicativo e desses eventos de uso: por exemplo, se a conta concluiu o cadastro, se já registrou alguma degustação e quando foi a última atividade. O objetivo é entender em que ponto as pessoas têm dificuldade e melhorar o Serviço. Esses indicadores não são compartilhados com terceiros, não são usados para publicidade e não são usados para entrar em contato com você.
+
 Também registramos mensagens de erro do aplicativo para diagnóstico.
 
 3.7. Analytics do site institucional e lista de espera
@@ -102,7 +104,7 @@ Se você reivindicar a página de um produtor, coletamos os dados que você info
     <h2 id="s4">4. Para Que Utilizamos Seus Dados</h2>
     <p>(i) Prestação do Serviço: criação e manutenção de conta, autenticação, publicação de degustações, exibição no feed social e rankings.
 
-(ii) Personalização e melhoria: ajustes do produto, insights agregados e anônimos, recomendações personalizadas.
+(ii) Personalização e melhoria: ajustes do produto, recomendações personalizadas e análises de uso, agregadas ou por conta, feitas pela equipe em ambiente de acesso restrito (seção 3.6).
 
 (iii) Comunicações transacionais: recuperação de conta, avisos de segurança, notificações sobre mudanças relevantes no Serviço.
 
@@ -132,6 +134,7 @@ O Barrica não vende dados pessoais a terceiros e não realiza publicidade direc
 • Receitas, sugestões ao catálogo, estabelecimentos e demais conteúdos que você cria · Execução contratual (Art. 7º, V) · Funcionalidade central
 • Denúncias e bloqueios · Exercício regular de direitos e cumprimento de obrigação de moderação (Art. 7º, II e VI) · Segurança da comunidade
 • Fotografias do scan mantidas após o encerramento da conta · Legítimo interesse (Art. 7º, IX) · Melhoria contínua do reconhecimento automático de rótulos, sem uso para publicidade e sem treinamento de modelos de inteligência artificial
+• Eventos de uso do aplicativo (analytics de produto) e indicadores de uso por conta · Legítimo interesse (Art. 7º, IX) · Entender como o aplicativo é usado e melhorá-lo, sem publicidade, sem venda de dados e sem contato com você a partir desses indicadores
 • Logs de acesso · Legítimo interesse (Art. 7º, IX) + obrigação legal (MCI) · Segurança
 • Registro de aceite · Legítimo interesse + dever de registro (Art. 37) · Comprovação
 
@@ -174,6 +177,7 @@ Para todas essas transferências internacionais, adotamos as salvaguardas previs
 • Fotos de degustação e de perfil: removidas quando você exclui o conteúdo correspondente.
 • Fotografias enviadas ao scan de rótulo: mantidas após a exclusão da conta, por decisão de projeto, para continuar apurando erros de leitura e melhorando o reconhecimento de rótulos. O registro que as ligava a você no banco de dados é apagado junto com a conta. Hoje o arquivo ainda fica guardado sob o identificador interno da conta encerrada, e estamos trabalhando para remover também essa referência; enquanto isso, se você preferir que a sua seja apagada, basta pedir pelo canal de privacidade.
 • Documentos de reivindicação de produtor: apagados automaticamente. O registro da reivindicação é excluído junto com a sua conta, e o documento é removido do armazenamento por rotina de limpeza que varre arquivos sem registro associado.
+• Eventos de uso e indicadores de uso por conta: enquanto a conta estiver ativa. Os indicadores guardados no nosso banco de dados são apagados junto com a conta. Os eventos já enviados ao PostHog continuam lá, associados ao identificador interno da conta encerrada, porque hoje não temos rotina que os apague automaticamente; se você quiser que sejam apagados, basta pedir pelo canal de privacidade.
 • Logs de acesso: mínimo de 6 meses (Art. 15 do Marco Civil da Internet).
 • Registros de aceite: até o fim dos prazos prescricionais (5 anos no CDC, 3 anos no Código Civil).</p>
 
@@ -231,7 +235,7 @@ Quando a alteração envolver nova finalidade incompatível com as originalmente
     <h2 id="s17">17. Vigência, Versão e Contato</h2>
     <p>Esta Política entra em vigor na data de sua publicação e permanece vigente por prazo indeterminado.
 
-Versão: 2.0 · 20 de setembro de 2026
+Versão: 2.1 · 29 de setembro de 2026
 
 Histórico de versões:
 • v1.0 (20 mar 2026): versão inicial
@@ -239,6 +243,7 @@ Histórico de versões:
 • v1.2 (17 jun 2026): correção da região de hospedagem do Supabase (West US/Oregon, EUA); a seção de transferência internacional passa a refletir que dados de conta, perfil e degustações são objeto de transferência internacional, com salvaguardas do Art. 33
 • v1.3 (17 jul 2026): inclusão do site institucional e da lista de espera como superfície de analytics anônimo sem cookies. Esta versão existiu apenas na cópia pública; a cópia do aplicativo permaneceu na v1.2, e a divergência foi corrigida na v2.0
 • v2.0 (20 set 2026): reescrita a partir de auditoria que comparou o texto com o banco de dados e o código. Passaram a constar: a leitura automática de rótulos e o envio das fotografias à Anthropic, nos Estados Unidos; a retenção real dessas fotografias e dos documentos de reivindicação após a exclusão de conta; o que a exclusão de conta de fato faz (desvinculação, não exclusão); a associação dos eventos de analytics ao identificador do usuário, corrigindo a descrição anterior de "identificador anônimo"; a leitura de localização por GPS a cada degustação, com arredondamento; a data de nascimento; a categoria de perfil; o Instagram; o login com Google e Apple e os campos recebidos dos provedores; a reivindicação de produtor, com CNPJ e documento comprobatório; e os demais conteúdos criados no aplicativo (receitas, sugestões de catálogo, estabelecimentos, denúncias e bloqueios). Foi removida a afirmação de que não havia outros terceiros recebendo dados pessoais
+• v2.1 (29 set 2026): passa a constar que a equipe consulta, em painel interno de acesso restrito, indicadores de uso por conta, com a finalidade (seções 3.6 e 4), a base legal (seção 5) e a retenção (seção 10); a seção 4 deixa de dizer que as análises de uso são só agregadas e anônimas; a seção 10 passa a dizer que os eventos já enviados ao PostHog não são apagados automaticamente na exclusão de conta
 
 Contato: <a href="mailto:barricaapp@gmail.com">barricaapp@gmail.com</a></p>
   </main>
