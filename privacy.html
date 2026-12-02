@@ -21,7 +21,7 @@
 
   <main>
     <h1>Política de Privacidade</h1>
-    <div class="meta">Versão 2.1 · atualizada em 29 de setembro de 2026</div>
+    <div class="meta">Versão 2.2 · atualizada em 21 de outubro de 2026</div>
 
     <nav class="toc" aria-label="Índice da Política de Privacidade">
       <strong>Índice</strong>
@@ -64,15 +64,15 @@ Nome completo, username (apelido público), endereço de e-mail, senha (criptogr
 Foto de perfil, bio/descrição pessoal, cidade, perfil do Instagram e categoria de perfil (como você se apresenta no universo da cachaça: Apreciador, Bartender, Sommelier de cachaça, Chef, Bar/Restaurante, Cachaçaria ou Instituição). Esses dados são fornecidos voluntariamente e podem ser alterados ou removidos a qualquer momento em Configurações.
 
 3.3. No uso do aplicativo
-Registros de degustação (rótulo, nota, descritores sensoriais, tipo de madeira, harmonização); fotos de rótulos e de momentos de consumo; nome do local informado; humor e clima no momento da degustação (emojis selecionados); interações sociais (curtidas, comentários, seguidores, menções, confrarias, listas); receitas que você cria, com capa e vídeo quando houver; sugestões ao catálogo (produtos, produtores, madeiras, ingredientes); estabelecimentos que você cadastra; denúncias e bloqueios que você registra; troféus conquistados; e data e hora de cada ação.
+Registros de degustação (rótulo, nota, descritores sensoriais, tipo de madeira, harmonização); fotos de rótulos e de momentos de consumo; nome do local informado; humor e clima no momento da degustação (emojis selecionados); interações sociais (curtidas, comentários, seguidores, menções, confrarias, listas); receitas que você cria, com capa e vídeo quando houver; sugestões ao catálogo (produtos, produtores, madeiras, ingredientes); estabelecimentos que você cadastra; denúncias e bloqueios que você registra; troféus conquistados; participação em ocasiões e o que você registra nelas (seção 3.11); e data e hora de cada ação.
 
 Localização: quando você autoriza o acesso no seu aparelho, o Barrica lê a posição do GPS no momento em que você salva uma degustação e a grava junto com ela. A coordenada é arredondada antes de ser gravada (precisão de aproximadamente 5 km), de modo que indica a região, não o endereço. Você pode negar ou revogar essa permissão nas configurações do seu sistema operacional a qualquer momento, e as degustações continuam funcionando sem ela.
 
 3.4. Dados técnicos e de segurança
-Logs mínimos de acesso (endereço IP, data/hora, identificação do dispositivo, eventos críticos de segurança) e registros de aceite e consentimento (versão dos documentos, timestamps, IP).
+Logs mínimos de acesso (endereço IP, data/hora, identificação do dispositivo, eventos críticos de segurança) e registros de aceite da Política e dos Termos de Uso (versão aceita, data e hora do registro e, quando disponível, a plataforma do aparelho (iOS, Android ou web)).
 
 3.5. Tecnologias de armazenamento local
-O Barrica utiliza localStorage/AsyncStorage do navegador ou do dispositivo para manter a sessão do usuário e preferências locais.
+O Barrica utiliza localStorage/AsyncStorage do navegador ou do dispositivo para manter a sessão do usuário e preferências locais. Quando você participa de uma ocasião, o aparelho guarda também um resumo dela (nome, anfitrião e horário), para abrir mais rápido. Esse resumo é apagado do aparelho quando você sai da conta ou a exclui.
 
 3.6. Analytics de produto
 O Barrica utiliza o PostHog (operador) para análise de uso do aplicativo (eventos como abertura de tela, criação de conta, ações em check-in, harmonização e interações sociais). Depois que você entra na sua conta, esses eventos passam a ser associados ao seu identificador de usuário e ao seu username, e não a um identificador anônimo: é possível, para nós, saber quais ações vieram de qual conta. Não enviamos ao PostHog o conteúdo das suas degustações, fotos ou comentários, apenas metadados de uso, e não utilizamos cookies de publicidade direcionada nem fazemos profiling para venda de dados.
@@ -99,10 +99,31 @@ A fotografia enviada é também armazenada por nós, em área privada, associada
 Fotografe apenas o rótulo. Evite enquadrar pessoas, documentos ou qualquer coisa que você não queira enviar a um serviço de terceiro.
 
 3.10. Reivindicação de produtor
-Se você reivindicar a página de um produtor, coletamos os dados que você informa para comprovar o vínculo: CNPJ, e-mail de contato, perfil do Instagram oficial, uma mensagem livre e um documento comprobatório, que fica em área privada de armazenamento. Esses dados são usados exclusivamente para analisar a reivindicação.</p>
+Se você reivindicar a página de um produtor, coletamos os dados que você informa para comprovar o vínculo: CNPJ, e-mail de contato, perfil do Instagram oficial, uma mensagem livre e um documento comprobatório, que fica em área privada de armazenamento. Esses dados são usados exclusivamente para analisar a reivindicação.
+
+3.11. Ocasiões (eventos de degustação e harmonização)
+Uma ocasião é um evento com nome, anfitrião, data e horário, como uma noite de degustação num bar ou numa cachaçaria. Você entra nela com um código que recebe no evento. Ao entrar, registramos que você participou daquela ocasião e quando entrou.
+
+Dentro da ocasião você pode escolher cachaças e pratos, sozinhos ou em combinação, marcar uma escolha como favorita e escrever um comentário. Quem participou da mesma ocasião vê:
+• quantas pessoas escolheram cada cachaça, prato e combinação, e quantas a marcaram como favorita, sem nomes. Ninguém vê a lista de quem marcou favorita. Quando uma combinação tem uma única escolha, o número pode deixar deduzir quem foi;
+• os comentários, com o seu nome, nome de usuário e foto de perfil.
+
+Quando a ocasião é marcada pelo Barrica para aparecer nas páginas das cachaças, a página de cada cachaça que esteve nela mostra a qualquer pessoa com conta no Barrica, sem nomes de participantes:
+• o nome da ocasião, o anfitrião e o troféu de participação, se houver. Isso vale desde o início da ocasião, inclusive enquanto ela acontece, e também para a cachaça de uma garrafa que um participante levou e cadastrou;
+• os pratos com que essa cachaça foi escolhida em combinação, com o número de escolhas e de favoritas, somados entre as ocasiões. Uma combinação só aparece quando foi escolhida ao menos 2 vezes.
+
+Se você levar uma garrafa e cadastrá-la na ocasião, ela aparece para os participantes. O aplicativo não mostra quem a levou. Se a garrafa for de uma cachaça do catálogo, a ocasião passa a aparecer na página dessa cachaça, como descrito acima.
+
+Se a ocasião tiver troféu de participação, ele é concedido na sua primeira escolha e aparece no seu perfil, visível a qualquer pessoa com conta no Barrica, com o nome do troféu e a data e a hora em que você o conquistou. Essa data costuma ser a do evento.
+
+Atenção a uma consequência dessas duas exibições juntas: como o troféu aparece na página da cachaça ao lado do nome da ocasião e do anfitrião, e os troféus de cada perfil são públicos para quem tem conta, qualquer pessoa com conta no Barrica consegue descobrir quem esteve em cada ocasião, com a data e a hora em que cada um fez a primeira escolha. Isso vale também enquanto a ocasião acontece: dá para saber quem está naquele momento no local do evento. Se você não quiser que a sua presença fique visível assim, não faça escolhas na ocasião; o troféu só é concedido na primeira escolha.
+
+Se você fizer uma degustação profunda a partir de uma ocasião, ela é uma degustação como as outras (seção 3.3), com o anfitrião no campo de local, e fica ligada à sua escolha. Se ela for pública, os aromas que você marcou entram, sem o seu nome, no resumo de aromas da ocasião, mostrado aos participantes só depois que a ocasião fecha e só quando ao menos 3 pessoas fizeram a degustação profunda da mesma cachaça. Com 3 ou 4 pessoas, o resumo pode mostrar os valores de cada prova, sem dizer de quem é cada um. Degustações privadas não entram no resumo.
+
+As escolhas, as favoritas e os comentários só podem ser feitos, alterados ou apagados enquanto a ocasião está aberta. Depois que ela fecha, fica como registro do evento.</p>
 
     <h2 id="s4">4. Para Que Utilizamos Seus Dados</h2>
-    <p>(i) Prestação do Serviço: criação e manutenção de conta, autenticação, publicação de degustações, exibição no feed social e rankings.
+    <p>(i) Prestação do Serviço: criação e manutenção de conta, autenticação, publicação de degustações, exibição no feed social e rankings, e participação em ocasiões.
 
 (ii) Personalização e melhoria: ajustes do produto, recomendações personalizadas e análises de uso, agregadas ou por conta, feitas pela equipe em ambiente de acesso restrito (seção 3.6).
 
@@ -127,6 +148,8 @@ O Barrica não vende dados pessoais a terceiros e não realiza publicidade direc
 • Humor/emojis · Execução contratual (Art. 7º, V) · Contexto da degustação
 • Localização aproximada da degustação, lida do GPS mediante permissão do sistema operacional e arredondada antes de gravar · Consentimento específico (Art. 7º, I) · Descoberta local
 • Interações sociais · Execução contratual (Art. 7º, V) · Feed, notificações
+• Participação em ocasiões, escolhas, favoritas, comentários e garrafas cadastradas na ocasião · Execução contratual (Art. 7º, V) · Registrar a experiência do evento e mostrá-la a quem participou
+• Troféu de participação exibido no perfil, com a data da conquista, e selo da ocasião na página da cachaça · Execução contratual (Art. 7º, V) · Reconhecer a participação no evento
 • Fotos de degustação e de perfil · Execução contratual (Art. 7º, V) · Funcionalidade central
 • Fotografia enviada ao scan de rótulo, inclusive seu envio à Anthropic · Execução contratual (Art. 7º, V) · Leitura automática do rótulo que você pediu
 • CNPJ, e-mail de contato e documento comprobatório na reivindicação de produtor · Execução contratual e exercício regular de direitos (Art. 7º, V e VI) · Comprovar o vínculo alegado
@@ -136,7 +159,7 @@ O Barrica não vende dados pessoais a terceiros e não realiza publicidade direc
 • Fotografias do scan mantidas após o encerramento da conta · Legítimo interesse (Art. 7º, IX) · Melhoria contínua do reconhecimento automático de rótulos, sem uso para publicidade e sem treinamento de modelos de inteligência artificial
 • Eventos de uso do aplicativo (analytics de produto) e indicadores de uso por conta · Legítimo interesse (Art. 7º, IX) · Entender como o aplicativo é usado e melhorá-lo, sem publicidade, sem venda de dados e sem contato com você a partir desses indicadores
 • Logs de acesso · Legítimo interesse (Art. 7º, IX) + obrigação legal (MCI) · Segurança
-• Registro de aceite · Legítimo interesse + dever de registro (Art. 37) · Comprovação
+• Registro de aceite da Política e dos Termos de Uso, inclusive depois da exclusão da conta · Cumprimento de obrigação legal (Art. 7º, II), dever de registro das operações (Art. 37) e conservação para cumprir obrigação legal (Art. 16, I) · Provar que você aceitou cada versão, já que cabe a nós essa prova (Art. 8º, § 2º)
 
 5.1. Registros de degustação de cachaça não se enquadram no rol taxativo de dados sensíveis do Art. 5º, II, da LGPD. Contudo, padrões de consumo podem permitir inferências sobre saúde. Por isso, o Barrica compromete-se a: (i) não compartilhar padrões individuais de consumo com terceiros para perfilamento comercial; (ii) não cruzar dados de consumo com dados de saúde; (iii) não realizar profiling de saúde mental com base em registros de humor/emojis.</p>
 
@@ -178,8 +201,11 @@ Para todas essas transferências internacionais, adotamos as salvaguardas previs
 • Fotografias enviadas ao scan de rótulo: mantidas após a exclusão da conta, por decisão de projeto, para continuar apurando erros de leitura e melhorando o reconhecimento de rótulos. O registro que as ligava a você no banco de dados é apagado junto com a conta. Hoje o arquivo ainda fica guardado sob o identificador interno da conta encerrada, e estamos trabalhando para remover também essa referência; enquanto isso, se você preferir que a sua seja apagada, basta pedir pelo canal de privacidade.
 • Documentos de reivindicação de produtor: apagados automaticamente. O registro da reivindicação é excluído junto com a sua conta, e o documento é removido do armazenamento por rotina de limpeza que varre arquivos sem registro associado.
 • Eventos de uso e indicadores de uso por conta: enquanto a conta estiver ativa. Os indicadores guardados no nosso banco de dados são apagados junto com a conta. Os eventos já enviados ao PostHog continuam lá, associados ao identificador interno da conta encerrada, porque hoje não temos rotina que os apague automaticamente; se você quiser que sejam apagados, basta pedir pelo canal de privacidade.
+• Participação, escolhas, favoritas e comentários em ocasiões: enquanto a conta existir. Enquanto a ocasião está aberta, você pode apagar uma escolha e o comentário dela; depois que ela fecha, para apagar um comentário seu basta pedir pelo canal de privacidade. Na exclusão da conta pelo aplicativo, são apagados.
+• Garrafa que você cadastrou numa ocasião: continua na ocasião, sem ligação com você, depois da exclusão da conta.
+• Troféu de participação: apagado com a conta, quando ela é excluída pelo aplicativo.
 • Logs de acesso: mínimo de 6 meses (Art. 15 do Marco Civil da Internet).
-• Registros de aceite: até o fim dos prazos prescricionais (5 anos no CDC, 3 anos no Código Civil).</p>
+• Registros de aceite da Política e dos Termos de Uso (a versão aceita, a data e a hora do registro e, quando disponível, a plataforma do aparelho): guardados enquanto a conta existir e por 5 anos depois da exclusão dela, o maior dos prazos prescricionais que se aplicam (5 anos no CDC, 3 anos no Código Civil). Ficam depois da exclusão porque são a prova de que você aceitou cada versão e porque a lei nos obriga a manter esse registro (seção 5). Quando a conta é excluída pelo aplicativo ou a seu pedido, o seu nome, e-mail e perfil são apagados; o registro fica ligado só ao identificador interno da conta e a um código calculado a partir do seu e-mail. O código não guarda o e-mail, mas permite conferir se um e-mail informado corresponde a ele; serve apenas para localizar o registro se for preciso provar o aceite e continua sendo um dado pessoal seu. Depois dos 5 anos, são apagados.</p>
 
     <h2 id="s11">11. Dados Anonimizados Após Exclusão de Conta</h2>
     <p>O Barrica poderá manter registros de degustação em formato anonimizado e agregado após a exclusão da conta, para preservação de rankings e melhoria contínua do Serviço.
@@ -212,7 +238,7 @@ A desvinculação é realizada por meios técnicos razoáveis e é irreversível
 (ii) Acesso aos dados pessoais que mantemos sobre você;
 (iii) Correção de dados incompletos, inexatos ou desatualizados;
 (iv) Anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos;
-(v) Portabilidade dos dados (exportação de suas avaliações em formato estruturado);
+(v) Portabilidade dos dados (exportação das suas avaliações, participações em ocasiões, escolhas, garrafas cadastradas e registros de aceite da Política e dos Termos de Uso, em formato estruturado);
 (vi) Informação sobre as entidades com as quais compartilhamos dados;
 (vii) Informação sobre a possibilidade de não fornecer consentimento e sobre as consequências;
 (viii) Revogação do consentimento a qualquer momento, de forma gratuita e facilitada.
@@ -228,14 +254,14 @@ Se identificarmos conta mantida por menor de 18 anos, procederemos à exclusão 
     <h2 id="s16">16. Alterações desta Política</h2>
     <p>Podemos atualizar esta Política para refletir mudanças no Serviço, em nossos fornecedores ou em requisitos legais e regulatórios. A versão vigente está sempre publicada em legal.barrica.app e reproduzida dentro do aplicativo, com número de versão, data e histórico de alterações ao final, para que você possa comparar o que mudou.
 
-Registramos qual versão você aceitou no momento do cadastro. Hoje o aplicativo ainda não reapresenta a Política a quem já tem conta quando ela é atualizada, e estamos construindo esse mecanismo; enquanto ele não existir, a publicação da nova versão nos dois endereços é a forma pela qual a mudança é comunicada.
+Registramos qual versão você aceitou no cadastro. Quando a Política muda, quem já tem conta vê a versão nova na próxima vez que abre o aplicativo, numa tela que pede o seu aceite, e o aplicativo registra esse aceite com a data e a hora em que ele chega aos nossos servidores. Se você estiver sem conexão, o aplicativo deixa seguir e envia o aceite assim que puder. Esses registros seguem o prazo da seção 10.
 
 Quando a alteração envolver nova finalidade incompatível com as originalmente informadas e que dependa de consentimento, solicitaremos novo consentimento específico antes de aplicar a mudança.</p>
 
     <h2 id="s17">17. Vigência, Versão e Contato</h2>
     <p>Esta Política entra em vigor na data de sua publicação e permanece vigente por prazo indeterminado.
 
-Versão: 2.1 · 29 de setembro de 2026
+Versão: 2.2 · 21 de outubro de 2026
 
 Histórico de versões:
 • v1.0 (20 mar 2026): versão inicial
@@ -244,6 +270,7 @@ Histórico de versões:
 • v1.3 (17 jul 2026): inclusão do site institucional e da lista de espera como superfície de analytics anônimo sem cookies. Esta versão existiu apenas na cópia pública; a cópia do aplicativo permaneceu na v1.2, e a divergência foi corrigida na v2.0
 • v2.0 (20 set 2026): reescrita a partir de auditoria que comparou o texto com o banco de dados e o código. Passaram a constar: a leitura automática de rótulos e o envio das fotografias à Anthropic, nos Estados Unidos; a retenção real dessas fotografias e dos documentos de reivindicação após a exclusão de conta; o que a exclusão de conta de fato faz (desvinculação, não exclusão); a associação dos eventos de analytics ao identificador do usuário, corrigindo a descrição anterior de "identificador anônimo"; a leitura de localização por GPS a cada degustação, com arredondamento; a data de nascimento; a categoria de perfil; o Instagram; o login com Google e Apple e os campos recebidos dos provedores; a reivindicação de produtor, com CNPJ e documento comprobatório; e os demais conteúdos criados no aplicativo (receitas, sugestões de catálogo, estabelecimentos, denúncias e bloqueios). Foi removida a afirmação de que não havia outros terceiros recebendo dados pessoais
 • v2.1 (29 set 2026): passa a constar que a equipe consulta, em painel interno de acesso restrito, indicadores de uso por conta, com a finalidade (seções 3.6 e 4), a base legal (seção 5) e a retenção (seção 10); a seção 4 deixa de dizer que as análises de uso são só agregadas e anônimas; a seção 10 passa a dizer que os eventos já enviados ao PostHog não são apagados automaticamente na exclusão de conta
+• v2.2 (21 out 2026): passam a constar as ocasiões, eventos de degustação em que você entra com um código: a participação, com data e horário; as escolhas, favoritas e comentários, e quem os vê; a garrafa cadastrada na ocasião; o troféu de participação público no perfil, com a data da conquista; o selo da ocasião na página da cachaça e o fato de que, cruzado com os troféus dos perfis, ele permite saber quem esteve em cada ocasião; a degustação profunda ligada à ocasião e o resumo de aromas da sala; os números de combinações na página da cachaça. Os registros de aceite da Política e dos Termos de Uso passam a ser guardados por 5 anos depois da exclusão da conta, e a descrição deles deixa de citar IP, que nunca foi gravado (seções 3.3, 3.4, 3.5, 3.11, 4, 5, 10 e 14). A seção 16 passa a descrever o aviso de nova versão a quem já tem conta.
 
 Contato: <a href="mailto:barricaapp@gmail.com">barricaapp@gmail.com</a></p>
   </main>
